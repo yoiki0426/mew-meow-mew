@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1eab542cb6358441b89a2f1c39db140, type: 3}
+  m_Name: "\u4E5D\u5C3E"
+  m_EditorClassIdentifier: 
+  ID: 20
+  Count: 0
+  rare: 3
+  HasCat: 1
+  sprite: {fileID: 21300000, guid: 180781fe4b407ed4d8172e2db4b6d426, type: 3}
+  Name: "\u4E5D\u5C3E\u8C93"
+  Phrase: "\u60F3\u8981\u6649\u898B\u672C\u8C93\uFF1F        \n\u90A3\u5C31\u8B93\u672C\u8C93\u770B\u770B\u4F60\u7684\u8AA0\u610F\u5427\u3002"
+  information: 
+  animator: {fileID: 9100000, guid: 69524c213682e67449190cd7f5288add, type: 2}

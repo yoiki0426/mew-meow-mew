@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1eab542cb6358441b89a2f1c39db140, type: 3}
+  m_Name: "\u661F\u7A7A"
+  m_EditorClassIdentifier: 
+  ID: 6
+  Count: 0
+  rare: 1
+  HasCat: 1
+  sprite: {fileID: 21300000, guid: c00dd4bfc64fc0242b0c111c5767ffd7, type: 3}
+  Name: "\u661F\u7A7A\u8C93"
+  Phrase: "\u661F\u661F\u662F\u5C0E\u822A\uFF0C\u7576\u4F60\u8FF7\u5931\u6642\uFF0C\u5C31\u4EF0\u671B\u661F\u7A7A\uFF0C\u6216\u8A31\u6703\u627E\u5230\u4F60\u7684\u65B9\u5411"
+  information: "\u661F\u7A7A\u8C93\u662F\u591C\u665A\u7684\u5B88\u8B77\u8005\u3002\n\u5B83\u6563\u767C\u51FA\u84BC\u7A79\u7684\u795E\u79D8\u6C1B\u570D\u3002\n\u661F\u7A7A\u8C93\u559C\u6B61\u5728\u591C\u665A\u7684\u8349\u5730\u4E0A\u6F2B\u6B65\uFF0C\u4E26\u6CE8\u8996\u8457\u661F\u661F\uFF0C\u4EFF\u4F5B\u5728\u8207\u5B87\u5B99\u5C0D\u8A71\u3002\n\u5B83\u4E5F\u559C\u6B61\u8207\u5176\u4ED6\u8C93\u54AA\u5206\u4EAB\u95DC\u65BC\u661F\u661F\u7684\u77E5\u8B58\uFF0C\u6210\u70BA\u5B87\u5B99\u7684\u5C0E\u904A\u3002\r\n"
+  animator: {fileID: 0}

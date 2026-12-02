@@ -11,3 +11,7 @@
 
 體力會隨現實時間恢復
 <img width="166" height="81" alt="螢幕擷取畫面 2026-09-02 140104" src="https://github.com/user-attachments/assets/62475a64-8dd3-4ce6-9d9e-a55018ab28f9" />
+
+
+<img width="1015" height="578" alt="螢幕擷取畫面 2026-12-02 161903" src="https://github.com/user-attachments/assets/ff4525c1-518c-45f5-9c41-64a102ee1bde" />
+可以按螢幕上下躲避障礙物，遇到怪物按下射擊鍵淨化並收集到貓咪
